@@ -66,9 +66,3 @@ replay_pid*
 *.zip
 *.tgz
 *.tar.gz
-
-# Ignore Gradle project-specific cache directory
-.gradle
-
-# Ignore Kotlin plugin data
-.kotlin
